@@ -1,3 +1,2 @@
-// Put your real links here. While a value is '#', the button does nothing.
-export const GITHUB_URL = '#'
-export const RESUME_URL = '#'
+export const GITHUB_URL = 'https://github.com/DANIYYL/'
+export const RESUME_URL = 'https://daniyyl.github.io/Portfolio/'
